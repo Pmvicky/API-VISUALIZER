@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 15px;
+    background-color: #f8f9fa;
+    color: #222;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #222;
+    color: white;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+.api-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.status {
+    font-weight: bold;
+    color: #16803c;
+}
+.api-card {
+    cursor: pointer;
+}
+
+.api-card:hover {
+    border-color: #555;
+}
+
+#apiDetails {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px;
+    overflow-wrap: anywhere;
+}
+
+#apiDetails pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+}

@@ -1,0 +1,7 @@
+{
+    "manifest_version":3,
+    "name": "Api Visualizer",
+    "version":"1.0.0",
+    "description":"Capture and inspect broswer network requests.",
+    "devtools_page":"devtools.html"
+}
